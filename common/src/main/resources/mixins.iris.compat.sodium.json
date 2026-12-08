@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.irisshaders.iris.compat.sodium.mixin",
+  "refmap": "iris.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "BlockRendererAccessor",
+    "EnumOptionBuilderImplAccessor",
+    "IntegerOptionBuilderImplAccessor",
+    "MixinAbstractBlockRenderContext",
+    "MixinArenaAggregator",
+    "MixinBlockRenderer",
+    "MixinChunkMeshBuildTask",
+    "MixinChunkMeshFormats",
+    "MixinChunkVertex",
+    "MixinChunkVertexConsumer",
+    "MixinDefaultChunkRenderer",
+    "MixinDefaultFluidRenderer",
+    "MixinRenderRegion",
+    "MixinRenderRegionManager",
+    "MixinRenderSectionManager",
+    "MixinRenderSectionManagerShadow",
+    "MixinShaderChunkRenderer",
+    "MixinSodiumGameOptions",
+    "MixinSodiumOptions",
+    "MixinSodiumWorldRenderer",
+    "MixinUniformData"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
